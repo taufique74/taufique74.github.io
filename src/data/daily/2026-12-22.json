@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-22",
+  "papers": [],
+  "resources": [
+    {
+      "title": "Example",
+      "author": "Example",
+      "summary": "Example",
+      "url": "https://github.com/stencil-hq/tern/blob/main/README.md",
+      "source": "GitHub"
+    }
+  ]
+}
