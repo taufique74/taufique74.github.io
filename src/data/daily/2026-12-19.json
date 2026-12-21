@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-19",
+  "papers": [
+    {
+      "title": "Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters",
+      "org": "Andrija Petrović et al.",
+      "summary": "A 4.6M-parameter speech synthesizer streams eight languages on one CPU core. The authors report 13–80 ms of compute to first audio and a mean word error rate of 2.4%.",
+      "why": "The small model had a problem word error missed. Low voices sounded robotic until the authors changed how they trained the model to vary pitch and tone.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.24460"
+        }
+      ]
+    },
+    {
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "org": "Jungwon Choi et al.",
+      "summary": "A voice model that listens while speaking can keep adding to its cache during silence. DuplexKV learns which frames to drop. The authors tested two models on interruptions in Full-Duplex-Bench.",
+      "why": "The gap between eviction policies grew on longer conversations. A short call can hide the cost of throwing away the wrong frames.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29415"
+        }
+      ]
+    },
+    {
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "org": "Harsh Pare et al.",
+      "summary": "DECIDE turns 570 calls between people and AI systems into 4,867 questions. Each clip lasts 3 to 25 seconds. Tasks include routing a request, choosing a tool and deciding when to speak.",
+      "why": "A transcript can get every word right and still leave out the cue that tells an agent to wait.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28106"
+        }
+      ]
+    },
+    {
+      "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+      "org": "Mohammad Sadegh Rasooli et al.",
+      "summary": "Across six public test sets, giving the model a vocabulary list cut errors on entity words by 69% relative to a baseline without the list. Overall word error fell by 10%.",
+      "why": "On a device with 4-bit weights, retrieving a shortlist made each decoding step 1.9× faster than attending to every entry.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.27663"
+        }
+      ]
+    },
+    {
+      "title": "What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories",
+      "org": "HaeJun Yoo et al.",
+      "summary": "Remove one sound from a video and leave the picture alone. Across five model interfaces, the models still reported hearing the missing sound in 47.6% to 82.7% of cases.",
+      "why": "The 636 paired tests isolate a failure that happens before an editor generates any audio.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28599"
+        }
+      ]
+    },
+    {
+      "title": "Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data",
+      "org": "Phurinat Polasa et al.",
+      "summary": "The team trained a Thai and Isan recognizer on 15,074 hours of public speech. Two teachers could replace a noisy label when they agreed on a transcript.",
+      "why": "The authors report 12.80% weighted character error across six public sets. Far-field meetings came in at 44.11%.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28904"
+        }
+      ]
+    },
+    {
+      "title": "Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks",
+      "org": "Aradhye Agarwal",
+      "summary": "Every 80 ms, Duplex-Qwen3-4B reads a token from one speaker and emits a word fragment or silence for the other. Separate predictions control when to speak and what to say.",
+      "why": "The self-play tests cover two speakers starting at once. The model works on timed tokens, so these tests leave the speech front end out of the picture.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28729"
+        }
+      ]
+    },
+    {
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "org": "Yijing Chen et al.",
+      "summary": "AV-DuplexBench tests whether an assistant follows visual cues while it listens and speaks. It scores cases where the assistant should change its behavior and cases where it should carry on.",
+      "why": "A system that stops at every visual change would look responsive on interruption tests alone.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11004"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "A tuning guide for local LLM inference",
+      "author": "Sybil Solutions",
+      "source": "GitHub",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "summary": "An agent skill for testing changes to a local model server. It separates startup time, time to first token and decoding speed so you can tune the part a user actually waits for."
+    }
+  ]
+}

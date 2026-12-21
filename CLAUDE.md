@@ -77,16 +77,13 @@ host — the deliberate constraint behind staying on GitHub Pages.
 
 ## What's New Daily (`/whats-new`)
 
-Auto-curated daily digest — papers + tech updates — fed by the briefing
-automation in `~/projects/automation` (its `/brief` skill writes here; see that
-repo's CLAUDE.md and `.claude/skills/brief/SKILL.md` step 6).
+Daily digest curated from public sources by a scheduled editor. Each edition
+has a Dhaka date and an array of papers. Optional arrays are releases,
+resources and noted. Legacy editions may also have radar. See DailyDigest.astro
+for the types. New items always link to their original source.
 
-- **Data**: one JSON per day in `src/data/daily/YYYY-MM-DD.json` — shape:
-  `{ date, papers[], radar[], noted[] }` (match an existing file). Skill-managed;
-  hand-edit only to fix content.
 - **Pages**: `src/pages/whats-new/index.astro` (latest day + calendar) and
   `src/pages/whats-new/[date].astro` (per-day, prev/next). Shared components:
   `DailyDigest.astro`, `DailyCalendar.astro`. Nav link "Daily" in `Header.astro`.
-- **Privacy rule (hard)**: only public sources appear here — Hugging Face papers
-  and LinkedIn/X radar. Slack and Gmail content must never enter this repo.
+- **Privacy rule (hard)**: only independently verified public sources appear here. Slack and Gmail content must never enter this repo.
 - Deploys like everything else: push to `main`.

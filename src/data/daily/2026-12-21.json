@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-21",
+  "papers": [
+    {
+      "title": "PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis",
+      "org": "Waris Quamer et al.",
+      "summary": "PromptDub tracks how a performance changes within a line and turns those changes into directions for a speech synthesizer. In listening tests on MELD-ST, listeners preferred its emotional timing and delivery in 91% of comparisons.",
+      "why": "The authors kept the acoustic model and vocoder. The experiment tests what better directions can do for the same synthesizer.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29967"
+        }
+      ]
+    },
+    {
+      "title": "TAC2: Timestamped Audio Captioning as composable functions",
+      "org": "Swapnil Bhosale et al.",
+      "summary": "TAC2 builds a timeline of who spoke, which words they stressed and when other sounds occurred. The authors feed that timeline to text models and use it to train a sound generator.",
+      "why": "A timestamp gives the generator a precise instruction. Move an event a second later and listen for what else changes.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2610.36568"
+        }
+      ]
+    },
+    {
+      "title": "MSU-Bench: Towards Speaker-Centric Understanding in Conversational Multi-Speaker Scenarios",
+      "org": "Zhaokai Sun et al.",
+      "summary": "MSU-Bench asks questions about conversations with several speakers. The authors vary how each question identifies the speaker and use human reviewers to check the generated questions and answers.",
+      "why": "If an answer changes when the question refers to the same person a different way, the model may have lost track of who was speaking.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2508.08155"
+        }
+      ]
+    },
+    {
+      "title": "Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior",
+      "org": "Atsuki Yamaguchi et al.",
+      "summary": "At 3B parameters, the authors estimate that a short synthetic warm-up saved at least 21 billion tokens of regular pretraining. Across model sizes, better grammar scores didn’t consistently predict downstream gains.",
+      "why": "Tasks that improved long-range retrieval were a better predictor. The gains also shrank when the training mix excluded web text.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2609.39827"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "title": "A 78 MB Bangla speech recognizer",
+      "author": "Md Hasibur Rahman",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Noobbbbb/whisper-small-bn-ctc-lite",
+      "summary": "The eight-block encoder ships as an int8 ONNX file for CPU inference. The model card reports 34.6% word error on FLEURS for the fine-tuned float model and lists separate CPU measurements for the smaller download."
+    },
+    {
+      "title": "Mistral 5 Nano and Flash enter preview",
+      "author": "Mistral AI",
+      "source": "Release notes",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "summary": "Nano activates 7B of its 95B parameters per token. Flash activates 24B of 422B. The total weight count still matters when sizing a machine to host either model."
+    }
+  ],
+  "noted": [
+    {
+      "author": "Tern",
+      "source": "GitHub",
+      "url": "https://github.com/stencil-hq/tern",
+      "summary": "Stencil’s Rust terminal keeps sessions alive after you close the window and can display diffs and diagrams alongside the shell."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-20",
+  "papers": [
+    {
+      "title": "Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection",
+      "org": "Yunlong Wang et al.",
+      "summary": "Two detectors often placed the first audio edit within 50 ms of the start of a recording. On a subset of PartialSpoof where the first qualifying edit began after 150 ms, more than 91% of their timestamped reports did this.",
+      "why": "A detector can flag a fake and still point to the wrong piece of audio. The paper tests both decisions.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28147"
+        }
+      ]
+    },
+    {
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "org": "Kirill Borodin et al.",
+      "summary": "The Speech Anti-Spoofing Arena compares 76 systems across 34 datasets. The authors also introduce tests for speech in 66 languages, dysarthric speech and Russian audio recorded through different channels.",
+      "why": "New voice generators still trip up detectors. The cross-dataset results give a better guide to that risk than a score on a familiar generator.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23279"
+        }
+      ]
+    },
+    {
+      "title": "Ring Mixing with Auxiliary Signal-to-Consistency-Error Ratio Loss for Unsupervised Denoising in Speech Separation",
+      "org": "Matthew Maciejewski et al.",
+      "summary": "Ring Mixing puts the same noisy source into different mixtures and penalizes a separator when its estimates disagree. On a benchmark based on WHAM!, the method cut residual noise by more than half in some settings.",
+      "why": "The authors also trained on noisy VoxCeleb recordings, a useful test for anyone collecting speech without a clean reference.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2604.08415"
+        }
+      ]
+    },
+    {
+      "title": "Executable annotations of SAE features",
+      "org": "Aditya N. Singh",
+      "summary": "Singh fits a rule that predicts when a sparse autoencoder feature will fire from a token and its context. Annotating and evaluating 147,000 features took seven hours on a node with four GH200s.",
+      "why": "A description can sound right on a balanced test and still predict far too many hits when the feature fires once in 10,000 tokens.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29416"
+        }
+      ]
+    },
+    {
+      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+      "org": "Changhao Pan et al.",
+      "summary": "AudioGram tests whether models can work with sound expressed as numbers or images. On these tasks, higher-resolution spectrogram images performed worse than numerical spectrograms.",
+      "why": "The input format that helped models recognize speech also cost them sensitivity to small acoustic differences.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22854"
+        }
+      ]
+    },
+    {
+      "title": "Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms",
+      "org": "Sagar Uprety et al.",
+      "summary": "Swapping the order of evidence can change a model’s judgment. The authors repeated their interventions on control cases where the proposed mechanism should have had no effect.",
+      "why": "Some interventions moved the controls just as much. That makes it hard to pin the bias on the mechanism under test.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29082"
+        }
+      ]
+    },
+    {
+      "title": "Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models",
+      "org": "Yang Zhou et al.",
+      "summary": "Sparrow measures how far sparse attention can diverge from dense attention while generating training examples. The authors report 2.0× to 2.4× faster rollouts on three Qwen3 sizes.",
+      "why": "Those numbers cover generation during reinforcement learning. The rest of the training step still takes time.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2606.08446"
+        }
+      ]
+    },
+    {
+      "title": "How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models",
+      "org": "Xiutian Zhao et al.",
+      "summary": "The authors found that adding unrelated synthetic sounds could change whether an audio-language model wrote out its reasoning.",
+      "why": "Two runs with the same spoken question can take different paths because of a sound in the background.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.25904"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "title": "Three small Phonon speech synthesizers",
+      "author": "Gradium",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "summary": "The three text-to-speech models range from 12 to 22 MB. That makes the largest download small enough to try alongside an on-device recognizer."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Paper Mono",
+      "author": "Paper",
+      "source": "Specimen",
+      "url": "https://paper.design/mono",
+      "summary": "The variable font includes 128 box-drawing characters and 32 blocks. The specimen lets you try a slashed zero and adjust spacing for code embedded in prose."
+    }
+  ]
+}
