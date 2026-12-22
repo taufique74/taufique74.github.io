@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-22",
+  "papers": [
+    {
+      "title": "Latency Controllable Speech Enhancement",
+      "org": "Hiroshi Sato, Takafumi Moriya, Tsubasa Ochiai and Marc Delcroix",
+      "summary": "Latency Control Adapters let one speech enhancer switch among seven lookahead settings. The authors report better enhancement quality than separately trained per-latency models, constant inference MACs and 76% fewer stored parameters. The comparison concerns those seven modes, not every possible latency budget.",
+      "why": "The same trained enhancer can serve different delay budgets without storing a full model for each setting.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30650"
+        }
+      ]
+    },
+    {
+      "title": "DUAL-AudioBench",
+      "org": "Seungho Lee, Aayush Singh and Arjun Bahuguna",
+      "summary": "This audio-replay benchmark uses 84 scenarios in 42 matched pairs to test whether voice agents update their understanding after a pause. Across three models and 4,368 trajectories, accuracy on branches where the earlier action succeeded was only 4.8–33.3%. Giving the true state explicitly helped, but did not eliminate action-selection failures.",
+      "why": "It scores both state beliefs and actions, exposing cases where a correct final action can hide a mistaken understanding.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30797"
+        }
+      ]
+    },
+    {
+      "title": "COMUS: conversational multi-talker speech translation",
+      "org": "Haoyuan Yang and colleagues",
+      "summary": "COMUS adapts Qwen3-Omni to generate translated text, speaker labels and speech tokens in one stream. Its SODA-SoulX training data contains about 26,000 hours of paired English–Chinese conversation. On AMI and AliMeeting, it reports speaker-attributed ASR-BLEU of 31.9 for English-to-Chinese and 20.4 for Chinese-to-English, ahead of most tested cascades.",
+      "why": "The evaluation covers speaker identity, overlapping speech and noise. The method takes an entire recording, so these results do not establish streaming performance.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30247"
+        }
+      ]
+    },
+    {
+      "title": "RAESep: extracting sounds described in words",
+      "org": "Hao Ma, Xiao-Lei Zhang and Xuelong Li",
+      "summary": "RAESep combines a constrained audio autoencoder with a flow-matching separator. It represents 32 kHz audio at 12.5 frames per second and trains for audio features, caption alignment and target extraction alongside reconstruction. The authors report improvements over an acoustic-autoencoder baseline and several existing methods across five datasets.",
+      "why": "With the separator held fixed, the study finds representations that extract sounds better despite reconstructing audio less accurately.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30088"
+        }
+      ]
+    },
+    {
+      "title": "CoTWatch: monitoring reasoning through activations",
+      "org": "Danial Namazifard, Peter Schneider-Kamp and Lukas Galke Poech",
+      "summary": "CoTWatch evaluates seven mid-reasoning monitoring tasks, including a multilingual split. Its MonitorAO activation monitor matches the average performance of task-specific linear probes and beats a trained monitor reading reasoning text at matched positions. It does not beat the text monitor when that monitor can read the full reasoning trace.",
+      "why": "The matched-position comparison separates what a monitor can infer during reasoning from what it can learn after reading the whole trace.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30946"
+        }
+      ]
+    },
+    {
+      "title": "Accounting for seed noise in language model pretraining",
+      "org": "Jinyu Tian",
+      "summary": "Using four public multi-seed suites and a controlled crossed grid, this study finds that checkpoint variation within one run cannot certify cross-task correlation with few seeds. Varying only one source of randomness also leaves total variance unidentified. It proposes recipe-specific variance estimates and dependence-aware comparisons for choosing proxy recipes.",
+      "why": "The paper separates pairwise transfer, a statistically supported winner and the recipe ranked first; these are different claims about a small training experiment.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30317"
+        }
+      ]
+    },
+    {
+      "title": "Weight averaging can erase parent-exclusive facts",
+      "org": "Jinyu Tian",
+      "summary": "A merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33–49% of their exclusive items. In the controlled MergeWorld setting, equal-weight averaging retains only 29–47% of branch-exclusive facts. Splitting a fixed fact-exposure budget across branches before merging improves retention in the tested setups.",
+      "why": "An improved overall score can coexist with selective knowledge loss. The study uses fact-level provenance to measure what a merge discards.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30467"
+        }
+      ]
+    },
+    {
+      "title": "jina-embeddings-v5.1-omni",
+      "org": "Florian Hönicke and colleagues",
+      "summary": "The 0.95B nano and 1.56B small embedding models cover text, images, documents, video and audio. Relative to v5-omni, their mean across five benchmarks rises by 5.3 and 3.3 points, respectively, with video gaining 12.0 and 8.4 points. The paper reports maintained multilingual text and visual-document retrieval performance.",
+      "why": "The update trains additional encoder adapters while retaining the earlier architecture after adapter merging. Embeddings still support dimension truncation and low-bit quantization.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.31221"
+        }
+      ]
+    },
+    {
+      "title": "Musical concepts in symbolic music embeddings",
+      "org": "Federico Simonetta and colleagues",
+      "summary": "A simple anchor-based projection reads musical attributes from ARIA and CLaMP3 MIDI embeddings using 2–28 examples. On ASAP composition chronology, embeddings reach Spearman correlation 0.93 versus 0.72 for handcrafted descriptors. On VG-MIDI, valence reaches 0.76 versus 0.50. These are attribute-ranking tests, not music-generation evaluations.",
+      "why": "The study tests whether small labeled anchor sets expose useful directions in existing music representations without training a large readout.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30933"
+        }
+      ]
+    },
+    {
+      "title": "Older find: text bias inside audio language models",
+      "org": "Hyebin Cho, Suho Yoo, Jaehyuk Jang, Changick Kim and Joon Son Chung",
+      "summary": "This June paper, revised in September, traces what happens when audio and text disagree. The authors find that text suppresses audio representations rather than erasing them. A training-free intervention routes late-layer audio activations back to earlier layers and reduces text dominance in their evaluations.",
+      "why": "The mechanistic analysis connects an observable audio-grounding failure to internal pathways and tests an intervention under conflicting inputs.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.18924"
+        }
+      ]
+    },
+    {
+      "title": "Older find: ROLECUE multilingual role binding",
+      "org": "Niaz Mohaiman Abtahi and Evan Maksud",
+      "summary": "This November diagnostic pairs 192 two-person action images with sentences in six languages, including Bangla. Across eight open-weight vision-language models, some can identify visual and linguistic roles separately but fail when matching images with sentences. The largest non-degenerate component-to-joint gaps reach 44.9 percentage points.",
+      "why": "Separate visual, linguistic and joint tests help distinguish a failure to recognize who acted from a failure to combine otherwise correct component predictions.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.10575"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "title": "NeuralSplice: one interface for local inference engines",
+      "author": "Joshua Warren",
+      "source": "GitHub",
+      "summary": "NeuralSplice 1.0 provides an OpenAI-compatible interface above local inference engines, with adaptive speculative decoding and optional cross-engine cache transfer. Its reported 83.3-fold follow-up speedup compares same-worker cached reuse against a forced-fresh request on an RTX 3090; it is not an 83-fold decode improvement or cross-engine transfer result.",
+      "url": "https://github.com/joshuaswarren/neuralsplice"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Env-RL: stateful sandboxes for agent training and evaluation",
+      "author": "GKE Labs",
+      "source": "GitHub",
+      "summary": "Env-RL offers remote gVisor sandboxes on Agent Substrate through Python, Go, gRPC and HTTP/MCP interfaces. Environments can suspend to snapshots and resume on the next guest call. The repository includes Harbor, OpenHands and NeMo Gym integrations. Its API is alpha, requires cluster setup and is not an officially supported Google product.",
+      "url": "https://github.com/gke-labs/env-rl"
+    }
+  ]
+}
