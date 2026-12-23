@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-23",
+  "papers": [
+    {
+      "title": "SPAR: selective retrieval for streaming speech models",
+      "org": "Mahmoud Al Ismail and Yangyang R. Xia",
+      "summary": "SPAR starts retrieval while a question is still arriving, then decides whether its draft answer needs the retrieved passages. On two spoken question-answering datasets, it matches always-retrieve streaming baselines while answering 19–34% of questions without waiting. With 3 seconds of added search latency, mean time to first token falls by up to 1.15 seconds.",
+      "why": "The latency result explicitly depends on delayed search; the method combines early retrieval with a learned decision about whether to wait.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.35317"
+        }
+      ]
+    },
+    {
+      "title": "TS-Encoder: selecting a speaker inside the speech encoder",
+      "org": "Duojia Li, Shuai Wang, Ke Zhang, Qingyang Hong, Lin Li and Haizhou Li",
+      "summary": "A reference utterance conditions the encoder to represent one speaker directly from overlapping speech, without reconstructing a separated waveform. On Libri2Mix, target-speaker word error rate is 10.67%, versus 12.53% for a waveform-extraction cascade. Target-aware spoken question-answering exact match rises from 60.60% to 70.08%.",
+      "why": "The language backend stays frozen. The paper also evaluates transfer to real meeting and dinner recordings in REAL-T English.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.33382"
+        }
+      ]
+    },
+    {
+      "title": "Wren: a small intelligibility filter for wearable audio",
+      "org": "Jian Tian",
+      "summary": "Wren uses 22,149 parameters to score whether speech is clear enough to retain. On 63.3 hours recorded by a desk-placed ESP32-S3 watch, it keeps 17.0% of audio while retaining 95% of confidently transcribed characters, using a five-second context window on either side. Silero VAD keeps 17.6%; that difference is within sampling uncertainty.",
+      "why": "The limitations are concrete: wrist recordings are too limited to rank the filters, and Wren performs worse than Silero on AISHELL-4 far-field meetings.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.33478"
+        }
+      ]
+    },
+    {
+      "title": "LiveAct: asynchronous tools in full-duplex voice dialogue",
+      "org": "Shoutao Guo, Mengyu Bu, Yan Zhou, Yun Hong and Yang Feng",
+      "summary": "LiveAct separates decisions about listening and speaking from asynchronous tool execution. It uses a one-second delegation clock, distractor-aware training and a non-blocking runtime with mid-turn interruption support. The authors train with 1,082 hours of speech and report sub-second steady-state speaking latency across their evaluations.",
+      "why": "The framework addresses variable tool runtimes without making the speech model wait synchronously. Its latency claim concerns steady-state speaking, not every tool-backed response.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.32383"
+        }
+      ]
+    },
+    {
+      "title": "SLS: teaching audio-text models finer speech distinctions",
+      "org": "Heng-Jui Chang and colleagues",
+      "summary": "Structured Local Supervision adapts audio-text encoders using accurate captions, targeted inaccurate captions and local contrastive supervision. Across three backbone families, it improves retrieval, classification and fine-grained ranking over pretrained checkpoints. Against ordinary SigLIP fine-tuning, structured captions improve ranking but reduce speech retrieval accuracy.",
+      "why": "Adapted encoders also correlate better with listener judgments of TTS instruction adherence without training on those ratings. The retrieval trade-off remains visible.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.34272"
+        }
+      ]
+    },
+    {
+      "title": "PATHOS-TTS: carrying emotion instructions through synthesis",
+      "org": "Zixun Sun, Ruisi Ye, Zikai Huang, Zhou Zhao and Mingye Xu",
+      "summary": "PATHOS-TTS combines a five-field delivery specification with changes to acoustic conditioning so that the requested emotion survives both token planning and waveform realization. On held-out speakers across three token-based TTS backbones, the authors report improvements in automatic measures and listener-rated emotion control.",
+      "why": "The method targets two separate failure points: underspecified emotion requests and reference-audio conditioning that retains the original speaker's emotional state.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.33294"
+        }
+      ]
+    },
+    {
+      "title": "FocusMe: bone-conduction guidance for speech enhancement",
+      "org": "Xianlong Liu, Rongliang Liu, Aihua Zou, Shilin Zeng, Kai Li and Wei Shi",
+      "summary": "FocusMe combines synchronized bone-conduction and air-conduction audio in a causal enhancement system. Bone-conduction features help reconstruct speech and identify the wearer without separate speaker enrollment. Across 13 test conditions built from ABCS and ESMB, mean character error rate falls from DCCRN's 22.85% to 17.03%.",
+      "why": "The result depends on paired, synchronized sensor input; it is not an enhancement method for an ordinary microphone recording alone.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.34137"
+        }
+      ]
+    },
+    {
+      "title": "CLEARCUT: reconstructing activations that affect model outputs",
+      "org": "Robin Hesse, Amin Parchami-Araghi, Umut Kaan Kavaklı and Bernt Schiele",
+      "summary": "CLEAR removes activation components with little downstream influence before sparse-autoencoder training. CUT then weights samples using the magnitude retained after cleaning. The combined CLEARCUT method improves downstream fidelity and the task relevance of learned concepts in the authors' experiments.",
+      "why": "The paper separates accurate activation reconstruction from preserving the information that the downstream model uses to make decisions.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.35258"
+        }
+      ]
+    },
+    {
+      "title": "Are feature discovery algorithms geometrically biased?",
+      "org": "Se Eun Choi and Paul Breiding",
+      "summary": "In synthetic settings with known features, discovery algorithms can split or merge poorly conditioned features even when the true decomposition is unique. The paper connects this behavior to decomposition conditioning and derives a possible loss-based mechanism under assumptions for a simplified linear encoder.",
+      "why": "A well-conditioned learned dictionary need not reflect well-conditioned underlying features. The evidence here comes from controlled synthetic configurations.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.35140"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "title": "ZONOS3-Small combines speech generation, recognition and audio understanding",
+      "author": "Zyphra",
+      "source": "Model card",
+      "summary": "The Apache-2.0 audio model has 61 billion total parameters and 3.9 billion active. Zyphra reports 70 ms p95 time to first audio for a registered voice at one concurrent stream on an H100 80 GB with 8-bit experts, rising to 220 ms at 16 streams. The card recommends ZONOS3-Mini instead for browsers, phones and laptops.",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Small"
+    },
+    {
+      "title": "inkling-selfspec speeds up a looped model with its own drafts",
+      "author": "TarunTomar122",
+      "source": "Repository",
+      "summary": "The project trains Inkling-2-Mini's first loop to draft tokens for full-model verification, reporting 1.92–1.96 times faster answers on 435 paired questions with matched accuracy. A separate KV-cache bridge reaches 2.00 times speed at 46/50 accuracy; the higher 2.26 times result scores 45/50. The smaller bridge evaluation should not be conflated with the verified drafting result.",
+      "url": "https://github.com/TarunTomar122/inkling-selfspec"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Open UI collects interaction recordings and implementation references",
+      "author": "21ar",
+      "source": "Repository",
+      "summary": "A UI reference library with recordings from more than 500 apps, plus design guides, Swift snippets and frame-by-frame storyboards. It organizes examples by app and interaction type so readers can inspect how interfaces respond to taps, swipes and drags. The repository is a collection of references rather than a drop-in component library.",
+      "url": "https://github.com/21ar/open-ui"
+    }
+  ]
+}
