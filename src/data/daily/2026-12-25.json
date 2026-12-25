@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-25",
+  "papers": [
+    {
+      "title": "AF-JEV: preserving acoustic judgment while adding skills",
+      "org": "Yang Liu and colleagues",
+      "summary": "AF-JEV uses prosody-focused replay to retain audio-sensitive decisions during adaptation. At a matched compute budget, the authors report a 5.2-point gain on same-text stress pairs over matched replay, with no detectable penalty to other skills. Their expanded evaluation covers 53 tasks; comparisons depend on matching benchmark configurations.",
+      "why": "The replay examples distinguish recordings with identical words but different emphasis, directly testing whether the model still uses acoustic evidence.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.38166"
+        }
+      ]
+    },
+    {
+      "title": "Imagining: text-only training for streaming multimodal replies",
+      "org": "Haolin He and colleagues",
+      "summary": "The authors fine-tune Qwen3-Omni's language component on 36,000 text-only dialogues, pairing descriptions of stream chunks with replies or silence markers. At inference, the original encoders process real audio and video. The resulting model beats four evaluated open-source streaming interaction models on five of six benchmarks.",
+      "why": "Text descriptions provide training examples for delayed and proactive replies without collecting corresponding streaming recordings. Real audio and video still enter through pretrained encoders at inference.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.38500"
+        }
+      ]
+    },
+    {
+      "title": "SPARC: streaming transcription with persistent speaker labels",
+      "org": "Abhinav Jain and colleagues",
+      "summary": "SPARC combines chunked recognition, sliding context and online speaker enrollment without an external speaker model or offline clustering. On full-length AMI recordings, the authors report low-latency concatenated minimum-permutation word error rates of 31.9% on IHM-Mix and 44.7% on SDM. Chunk length controls the accuracy-latency trade-off.",
+      "why": "The evaluation separates continuous meetings from shorter utterance groups, where reported error rates are much lower. That distinction matters when assessing long-recording performance.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.38703"
+        }
+      ]
+    },
+    {
+      "title": "LeanTTS: 58M-parameter streaming voice synthesis",
+      "org": "Xin Jin and colleagues",
+      "summary": "LeanTTS generates English and Mandarin speech in chunks, conditioned on text, reference audio and earlier chunks. With eight sampling steps and the reference registered in advance, the authors report a real-time factor of 0.669. On Seed-TTS, English word error rate is 2.86% and Mandarin character error rate is 2.74%.",
+      "why": "Four-step distillation reduces the reported real-time factor by 59% and median first-audio delay by 268 ms, with some synthesis-quality loss. The reference-registration condition is part of the timing setup.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.38755"
+        }
+      ]
+    },
+    {
+      "title": "A structured speaker model with inspectable latent states",
+      "org": "Yang Liu and colleagues",
+      "summary": "The method maps frozen speech features into speaker, content and environment states, then trains on pairs that change one factor at a time. Controlled-pair regularization reduces LibriSpeech equal error rate from 1.18% to 0.55%. Speaker-state probes show strong separation, but content and environment remain partly entangled.",
+      "why": "The paper also finds WavLM-large layer 2 yields 4.04% equal error rate versus 13.50% at the final layer, showing how much speaker verification can depend on the chosen representation layer.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.39660"
+        }
+      ]
+    },
+    {
+      "title": "Adaptive code allocation without retraining a speech codec",
+      "org": "Shuanglin Li and colleagues",
+      "summary": "This offline method reallocates a fixed code budget across frames in frozen speech codecs. Encoder and decoder infer the same allocation from shared first-stage codes. An utterance-level choice selects between proposed and reference reconstructions; quality gains vary by codec at matched budgets.",
+      "why": "The listening study assesses ungated proposals rather than the deployed selective policy. Its perceptual results therefore do not directly validate that final policy.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.38256"
+        }
+      ]
+    },
+    {
+      "title": "Search-ASR: retrieving names during speech recognition",
+      "org": "Yuezhang Peng and colleagues",
+      "summary": "Search-ASR trains speech agents to query search engines using audio cues and utterance context, then combine retrieved names with the audio. On entity-focused benchmarks, it reduces English word error rate by 53.1% and Chinese character error rate by 25.5% relative to its Qwen3-Omni initialization, while improving entity recall.",
+      "why": "These are relative reductions on entity-focused English and Chinese tests, not general-purpose ASR scores. The training framework also targets redundant searches and unnecessary rewriting.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.38649"
+        }
+      ]
+    },
+    {
+      "title": "Earlier find: shared safety representations across text and speech",
+      "org": "Abdulhady Abas Abdulla and colleagues",
+      "summary": "Submitted December 1, this study examines English-text preference alignment in SeamlessM4T-v2 2.3B and Qwen2-Audio 7B. Activation patching, sparse autoencoders and probes locate refusal-associated representations mainly in decoder layers 16-22. Interventions support transfer across English, Central Kurdish, Arabic and Kurdish speech.",
+      "why": "The evidence concerns targeted causal interventions in two studied architectures. It supports a shared-representation hypothesis without establishing universal safety transfer across models or languages.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.39152"
+        }
+      ]
+    },
+    {
+      "title": "Earlier find: speculative listening for full-duplex speech models",
+      "org": "Yutong Bian and colleagues",
+      "summary": "Submitted November 4, Speculative Listening drafts future output while waiting for audio, assuming silence, then verifies drafts when the next chunk arrives. On the authors' eight-task TickTock-Bench, it accelerates speaking chunks by 2.6-2.8 times and tool-call chunks by up to 23.4 times. The framework is training-free.",
+      "why": "The reported gains concern particular chunk types, not total conversation speed. Across four models, the study finds incoming audio leaves output unchanged in 95.3% of chunks, motivating the speculative work.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.06982"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "title": "GLM-5.4 model weights and serving support",
+      "author": "Z.ai",
+      "source": "Model card",
+      "summary": "The public GLM-5.4 model repository lists 754B parameters and a Loop Transformer architecture. Its model card links local deployment support for SGLang, vLLM, TokenSpeed and Transformers. The license is listed as other; claims of intelligence comparable to 2T-3T-parameter models are the developer's characterization, not a benchmark result in the card.",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Earlier find: GSLM2 training code and checkpoints",
+      "author": "Meta's GSLM2 team",
+      "source": "Repository",
+      "summary": "GSLM2 provides speech encoders, multi-stream spoken language models, synthesis components and released checkpoints. The repository documents training and evaluation pipelines. Language-model training and benchmark evaluation currently require fairseq2; native PyTorch support is planned. Code and checkpoints use CC BY-NC 4.0, restricting commercial use.",
+      "url": "https://github.com/facebookresearch/gslm2"
+    }
+  ]
+}
