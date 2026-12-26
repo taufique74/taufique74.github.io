@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-26",
+  "papers": [
+    {
+      "title": "AAC-Bench tests whether voice agents act on surrounding sound",
+      "org": "The Hieu Pham, Phuc Huynh, Long Quan Ton and Duc Dung Nguyen",
+      "summary": "This December 24 paper evaluates whether environmental sounds change an agent's behavior appropriately. MiMo-V2.6-Flash's AAC-F1 falls from 79.7 with text context to 55.6 with audio; Gemini 3.8 Live falls from 82.9 to 45.8. Models can miss sounds during speech or recognize them without taking the right action.",
+      "why": "The benchmark separates hearing an event from using it to decide what to do, exposing failures that transcription-focused tests leave out.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40235"
+        }
+      ]
+    },
+    {
+      "title": "SpeechReader represents speech as text for frozen language models",
+      "org": "Yi-Jen Shih, Haohe Liu, Puyuan Peng, David Harwath and Abdelrahman Mohamed",
+      "summary": "The December 23 preprint encodes phones, duration, pitch, loudness and spectral shape as SpectroText, then reconstructs audio with a trained decoder. Frozen text LLMs read and edit that representation. The authors report up to 83.7% on MMAU test-mini speech questions and voice-cloning word error rate falling from 28.6% to 5.4% with a learned skill.",
+      "why": "The language model stays frozen, but the system still needs a trained speech encoder and decoder. The reported gains depend on the task and prompting or learned skill.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.39974"
+        }
+      ]
+    },
+    {
+      "title": "SherryOmni adapts a frozen Qwen4 model for spoken dialogue",
+      "org": "José Carlos García Ortega and Marta Barea-Sepúlveda",
+      "summary": "The authors train 14.95 million speech-interface parameters on one RTX PRO 6000 Blackwell while freezing an adapted Qwen4-35B-A3B. In a matched comparison, NVFP4 cuts storage by 54.4% but scores 920/1,000 on BBH versus BF16's 937/1,000. Three scripted browser turns start playback 1.39–2.41 seconds after speech ends.",
+      "why": "The December 24 paper reports storage, accuracy and response timing together. Short utterances remain difficult, and its small diagnostic tests do not establish broad dialogue gains.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40932"
+        }
+      ]
+    },
+    {
+      "title": "RoboHEARD captures multi-speaker speech from a moving robot",
+      "org": "Wang Xiang and colleagues",
+      "summary": "This December 24 dataset paper describes 62.75 hours of Mandarin audio and video from 91 participants in 314 sessions. A physical robot carries six microphones and six cameras through home-companion and shopping-assistance scenarios. Labels include speaker identities, utterance boundaries and transcripts.",
+      "why": "Its offline and streaming evaluation protocol jointly assesses recognition, speaker attribution and responsiveness under overlap, robot echoes, motion noise and visual occlusion.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40614"
+        }
+      ]
+    },
+    {
+      "title": "Explicit phonetic cues bring no detectable gain in this Whisper test",
+      "org": "Joon Park and Geonhwi Hwang",
+      "summary": "A December 24 study tests Korean stop contrasts in read speech. These confusions account for at most 1.01% of Whisper's character errors. Adding category supervision or vowel pitch during whisper-small fine-tuning on 10 hours of speech does not detectably reduce the targeted errors across three runs per condition.",
+      "why": "Even perfect correction would lower overall character error rate by at most 0.13 percentage points. The paper also provides a forced-choice probe for measuring a recognizer's existing cue preferences before adding supervision.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.41034"
+        }
+      ]
+    },
+    {
+      "title": "Emotion scores depend strongly on whether a model reads or listens",
+      "org": "Neda Mousavi, Felix Burkhardt and Björn Schuller",
+      "summary": "The December 24 study analyzes 30 German speakers across seven speaking tasks. An acoustic model trained on acted emotion and a zero-shot text classifier produce different profiles: text scores favor emotion over neutral more often, while acoustic scores lean neutral. Modality has a stronger effect than speaking task.",
+      "why": "The study treats outputs as probabilistic profiles rather than ground-truth emotion labels. Its results expose a modality difference when applying emotion models to ordinary speech.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40726"
+        }
+      ]
+    },
+    {
+      "title": "Zeitgeist maps sparse features inside time-series foundation models",
+      "org": "Felix Divo and colleagues",
+      "summary": "The December 23 preprint applies sparse autoencoders to nine time-series foundation models across three architecture families. Zeitgeist automatically characterizes latent features by activating geometries, captions, frequency, locality and positional preference. The authors also use internal features for targeted activation interventions.",
+      "why": "It extends sparse-feature analysis beyond language and vision, with a common characterization method for comparing representation structure across time-series architectures.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.39630"
+        }
+      ]
+    },
+    {
+      "title": "Attribution Vergence measures how model contributions reorganize",
+      "org": "Jin Hu, Jiakai Wang, Ke Xu and Xianglong Liu",
+      "summary": "This December 24 paper measures changes in the effective dimensionality of attributed feature contributions across attention and convolution. Experiments cover grokking and adversarial transfer; the authors report stronger behavioral responses than prior analysis tools and test mechanistic hypotheses through interventions.",
+      "why": "It supplies a computable indicator linking attribution structure to behavior, with mathematical analysis of stability and bounds. The experimental scope is grokking and generative adversarial transfer.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40643"
+        }
+      ]
+    },
+    {
+      "title": "Competing visual interpretations coexist before a VLM answers",
+      "org": "Junfei Lin and Jiehui Qian",
+      "summary": "A December 24 study uses layerwise sparse autoencoders on nine vision-language model configurations and 13 ambiguous-figure families. Steering and ablating the top three interpretation-linked features shift anchor responses in the expected direction in 93/116 and 98/116 pairs. Features ranked second and third often have more effect than the top feature alone.",
+      "why": "The authors test fixed features on 20 variants per family; both interventions retain positive effects in 104/116 pairs after averaging over variants. The evidence covers these stimulus families rather than arbitrary images.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40730"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "title": "Ling-3.3-flash adds a multimodal open-weight model with 1M context",
+      "author": "inclusionAI",
+      "source": "Model card",
+      "summary": "MIT-licensed Ling-3.3-flash accepts text, images and video with 25B active parameters per token. The card reports an Artificial Analysis Intelligence Index v5.1.1 score of 41 versus 30 for Ling-3.2-flash. Standard native-1M serving is documented on eight 141GB-class GPUs. Some listed agent benchmarks use corrected tasks or rubrics, so their scores need those protocol details.",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    }
+  ],
+  "resources": [
+    {
+      "title": "ShipVoice collects optional components for LiveKit voice agents",
+      "author": "ShipVoice",
+      "source": "Repository",
+      "summary": "A toolkit find rather than a dated release: this MIT-licensed package combines optional memory, document retrieval, vector stores, plugins and transport adapters. Its hearing examples cover voice isolation, speech detection and diarized recognition. The documented voice-isolation path requires LiveKit Cloud and does not work on the alternative SFU transports.",
+      "url": "https://github.com/shipvoicekit/shipvoice"
+    },
+    {
+      "title": "nit brings repository navigation into local pull-request review",
+      "author": "Sidharth Rathi and contributors",
+      "source": "Repository",
+      "summary": "A code-review tool find with keyboard-driven go-to-definition and repository search inside pull requests. It runs locally and publishes source under AGPL-3.0. The README distinguishes official downloads, whose AI features require a Pro licence key, from a self-build option that includes those features. The project name and logo are excluded from the licence.",
+      "url": "https://github.com/sidwebworks/nit"
+    }
+  ]
+}
